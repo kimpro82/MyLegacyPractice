@@ -81,6 +81,7 @@ Ada is actually not a legacy language. It remains in active use in fields such a
        Cruise_Level      : Cruise_Altitude := To_Feet (Measured_Altitude);
        Converted_Altitude : Meters := To_Meters (Cruise_Level);
        Airspeed          : Operational_Airspeed := 250.0;
+
     begin
        -- Uncomment either line to see a compile-time type mismatch error:
        -- Cruise_Level := Measured_Altitude;
@@ -107,6 +108,7 @@ Ada is actually not a legacy language. It remains in active use in fields such a
           when Constraint_Error =>
              Put_Line ("Rejected airspeed outside the operational range.");
        end;
+
     end Strong_Typing;
     ```
   </details>

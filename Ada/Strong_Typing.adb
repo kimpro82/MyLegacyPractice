@@ -31,6 +31,7 @@ procedure Strong_Typing is
    Cruise_Level      : Cruise_Altitude := To_Feet (Measured_Altitude);
    Converted_Altitude : Meters := To_Meters (Cruise_Level);
    Airspeed          : Operational_Airspeed := 250.0;
+
 begin
    -- Uncomment either line to see a compile-time type mismatch error:
    -- Cruise_Level := Measured_Altitude;
@@ -57,4 +58,5 @@ begin
       when Constraint_Error =>
          Put_Line ("Rejected airspeed outside the operational range.");
    end;
+
 end Strong_Typing;
